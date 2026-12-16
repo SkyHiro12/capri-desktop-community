@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+__pycache__/
+*.pyc
+*.log
+*.bak
+config.json
+memory.json
+pc_index.json
+.env

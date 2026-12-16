@@ -1,0 +1,13 @@
+sounddevice
+vosk
+SpeechRecognition
+numpy
+scipy
+pyaudiowpatch
+edge-tts
+requests
+discord.py
+PyNaCl
+davey
+pycaw
+comtypes
